@@ -1,4 +1,5 @@
 #include "sort.h"
+#include <stddef.h>
 /**
  * bubble_sort - applies bubble sort to an array
  * @array: array to be sorted
@@ -6,7 +7,7 @@
  * */
 void bubble_sort(int *array, size_t size)
 {
-int i = 0;
+unsigned int i = 0;
 int j = 0;
 int k = 1;
 
