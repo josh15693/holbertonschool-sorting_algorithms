@@ -24,6 +24,7 @@ while (k == 1)
 		k = 1;
 	}
 	i++;
+	print_array(array, size);
 	}
 	i = 0;
 }
