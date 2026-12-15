@@ -21,10 +21,10 @@ while (k == 1)
 		j = array[i];
 		array[i] = array[i + 1];
 		array[i + 1] = j;
+		print_array(array, size);
 		k = 1;
 	}
 	i++;
-	print_array(array, size);
 	}
 	i = 0;
 }
