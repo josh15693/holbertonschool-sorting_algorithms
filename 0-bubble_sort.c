@@ -4,7 +4,7 @@
  * bubble_sort - applies bubble sort to an array
  * @array: array to be sorted
  * @size: size of array
- * 
+ *
  */
 void bubble_sort(int *array, size_t size)
 {
