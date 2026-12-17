@@ -23,7 +23,7 @@ void insertion_sort_list(listint_t **list)
 		/* saves the spot where the next loop will go from */
 		next_node = curr_node->next;
 		/* swap while the current node is less than the previous one */
-		while (curr_node->n < curr_node->prev->n)
+		while (curr_node->prev != NULL && curr_node->n < curr_node->prev->n)
 		{
 			/* order goes from a, b, c, d to a, c, b, d (c is current) */
 			node_a = curr_node->prev->prev;
