@@ -60,7 +60,7 @@ int partition(int *array, int lo, int hi, size_t size)
 		if (array[j] < pivot)
 		{
 			i++;
-			if (i != j)
+			if (i != j && array[i] != array[j])
 			{
 				swap(&array[i], &array[j]);
 				print_array(array, size);
@@ -68,7 +68,7 @@ int partition(int *array, int lo, int hi, size_t size)
 		}
 		j++;
 	}
-	if (i + 1 != j)
+	if (i + 1 != j && array[i + 1] != array[j])
 	{
 		swap(&array[i + 1], &array[j]);
 		print_array(array, size);
