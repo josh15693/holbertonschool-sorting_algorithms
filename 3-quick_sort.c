@@ -34,7 +34,6 @@ int partition(int *array, int lo, int hi)
 	i = lo - 1;
 	j = lo;
 
-	// pivot, at the start is just the last element of the array
 	pivot = array[hi];
 	
 	while (j < hi)
@@ -54,4 +53,3 @@ int partition(int *array, int lo, int hi)
 
 	return i + 1;
 }
-
